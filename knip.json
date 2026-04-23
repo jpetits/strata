@@ -1,0 +1,8 @@
+{
+  "$schema": "https://unpkg.com/knip@latest/schema.json",
+  "entry": ["src/main.ts", "src/**/*.module.ts"],
+  "project": ["src/**/*.ts"],
+  "ignore": ["src/**/*.spec.ts", "test/**/*.ts"],
+  "ignoreDependencies": ["source-map-support", "ts-loader"],
+  "ignoreExportsUsedInFile": true
+}
